@@ -1,14 +1,14 @@
 %global appname claude-desktop
 %global appdir /usr/lib/%{appname}
-%global deb_version 18.35363.2
+%global deb_version 19.9903.1
 %global deb_name %{appname}_%{deb_version}_amd64
-%global deb_sha256 524f1235f3d5b49bcd7351569def75c5744155d81db4f1c2d05c42e94f40ea40
+%global deb_sha256 8b615bee7356063648abccaf8e8213bfd0bea095f57fb25415d0ab207a333ae3
 # Upstream ships byte-identical assets whose mtimes differ by a second; let
 # Fedora's linkdupes brp hardlink them anyway (rpmlint files-duplicated-waste).
 %global linkdupes_options --ignore-mtime
 
 Name:           claude-desktop
-Version:        18.35363.2
+Version:        19.9903.1
 Release:        1%{?dist}
 Summary:        Unofficial Fedora package for Claude Desktop
 
@@ -150,6 +150,9 @@ ln -s ../edk2/ovmf/OVMF_VARS_4M.qcow2  %{buildroot}/usr/share/OVMF/OVMF_VARS_4M.
 /usr/share/OVMF/OVMF_VARS_4M.fd
 
 %changelog
+* Sun Dec 13 2026 Hitesh Aidasani <hitesh@gmail.com> - 19.9903.1-1
+- Update to upstream version 19.9903.1
+
 * Sun Dec 06 2026 Hitesh Aidasani <hitesh@gmail.com> - 18.35363.2-1
 - Update to upstream version 18.35363.2
 
